@@ -12,6 +12,14 @@ uvicorn main:app --reload
 ```
 API docs: http://127.0.0.1:8000/docs
 
+## Flask backend (alternative)
+Same API built with Flask, so you can compare FastAPI and Flask.
+```
+cd backend-flask
+pip install -r requirements.txt
+python app.py
+```
+
 ## Frontend
 ```
 cd frontend
@@ -21,6 +29,6 @@ npm run dev
 Open http://localhost:5173
 
 ## Tech
-- Backend: FastAPI, SQLAlchemy, Pydantic, PostgreSQL
+- Backend: FastAPI (and a Flask version), SQLAlchemy, Pydantic, PostgreSQL
 - Frontend: React, TypeScript, Vite
 - APIs: GET /tasks, POST /tasks, PATCH /tasks/{id}, DELETE /tasks/{id}
