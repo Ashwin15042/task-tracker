@@ -19,6 +19,6 @@
    JWT_SECRET=<a-long-random-string> PORT=4000 npx pm2 start dist/index.js --name task-api
    ```
 5. Test: open `http://<EC2_PUBLIC_IP>:4000/health`
-6. In `mobile/src/api.ts`, set `API_URL = "http://<EC2_PUBLIC_IP>:4000"`
+6. In `mobile-app/src/api.ts`, set `API_URL = "http://<EC2_PUBLIC_IP>:4000"`
 
 Stop the instance when you are not using it so it stays inside the free tier.

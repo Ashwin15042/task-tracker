@@ -31,11 +31,11 @@ Endpoints: POST /auth/register, POST /auth/login, then GET/POST/PATCH/DELETE /ta
 
 ## Mobile app (React Native + Expo)
 ```
-cd mobile
+cd mobile-app
 npm install
 npx expo start     # scan the QR code with the Expo Go app
 ```
-Set `API_URL` in `mobile/src/api.ts` to your computer's local IP (or EC2 IP).
+Set `API_URL` in `mobile-app/src/api.ts` to your computer's local IP (or EC2 IP).
 
 ## Deploy to AWS
 See docs/deploy-aws-ec2.md.
